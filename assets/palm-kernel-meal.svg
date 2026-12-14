@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#303c2d"/><stop offset="1" stop-color="#121812"/></linearGradient>
+    <linearGradient id="bowl" x2=".8" y2="1"><stop stop-color="#c1a56a"/><stop offset="1" stop-color="#6f5833"/></linearGradient>
+    <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M3 4l5 8M15 2l-3 7M18 15l-6 4M2 17l5-3" stroke="#d4b776" stroke-width="2" opacity=".42"/></pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="640" cy="106" r="118" fill="#72815b" opacity=".13"/>
+  <path d="M100 357h600" stroke="#d4b776" stroke-opacity=".22"/>
+  <ellipse cx="403" cy="304" rx="226" ry="76" fill="#090d09" opacity=".45"/>
+  <path d="M189 233q214-69 428 0l-32 89q-182 83-366 0z" fill="url(#bowl)" stroke="#d5bc83" stroke-width="5"/>
+  <ellipse cx="403" cy="235" rx="215" ry="70" fill="#413721" stroke="#d5bc83" stroke-width="5"/>
+  <ellipse cx="403" cy="227" rx="193" ry="54" fill="#725b33"/>
+  <ellipse cx="403" cy="227" rx="193" ry="54" fill="url(#grain)"/>
+  <g fill="#e1c986" opacity=".72"><circle cx="320" cy="219" r="5"/><circle cx="374" cy="244" r="4"/><circle cx="449" cy="208" r="5"/><circle cx="505" cy="239" r="4"/><circle cx="558" cy="217" r="5"/><circle cx="273" cy="242" r="3"/></g>
+  <path d="M244 305q159 61 318 0" fill="none" stroke="#e1c986" stroke-opacity=".32" stroke-width="4"/>
+</svg>

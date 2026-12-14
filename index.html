@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10130f">
+  <meta name="description" content="PT ZEFA KOMODITI NUSANTARA sources Indonesian commodities for global markets. Explore palm kernel meal, green coffee beans, agarwood and coconut charcoal.">
+  <title>ZEFA Commodities | Indonesian Supply, Global Standards</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f5f4ed;
+      --muted: #a9ada3;
+      --base: #10130f;
+      --surface: #181c17;
+      --surface-raised: #20251e;
+      --line: rgba(235, 230, 207, .13);
+      --gold: #d3b76c;
+      --gold-light: #ead9a5;
+      --green: #879b72;
+      --content: 1160px;
+      --serif: Georgia, "Times New Roman", serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 86px; }
+    body {
+      margin: 0;
+      background: var(--base);
+      color: var(--ink);
+      font: 16px/1.6 "Segoe UI", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    a:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 4px; }
+    .wrap { width: min(var(--content), calc(100% - 48px)); margin-inline: auto; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--gold-light);
+      font-size: .73rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { content: ""; width: 26px; height: 1px; background: var(--gold); }
+
+    .site-header {
+      position: sticky;
+      z-index: 20;
+      top: 0;
+      border-bottom: 1px solid var(--line);
+      background: rgba(16, 19, 15, .94);
+      backdrop-filter: blur(14px);
+    }
+    .header-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
+    .brand-mark {
+      width: 39px;
+      height: 39px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(211, 183, 108, .7);
+      border-radius: 50%;
+      color: var(--gold-light);
+      font: 700 1rem var(--serif);
+    }
+    .brand-name { display: block; font-size: .9rem; font-weight: 750; letter-spacing: .11em; }
+    .brand-sub { display: block; margin-top: 1px; color: var(--muted); font-size: .62rem; letter-spacing: .13em; }
+    .main-nav { display: flex; align-items: center; gap: 29px; }
+    .main-nav a {
+      color: #d1d2c9;
+      font-size: .83rem;
+      text-decoration: none;
+      transition: color .2s ease;
+    }
+    .main-nav a:hover { color: var(--gold-light); }
+    .main-nav .nav-cta {
+      padding: 10px 16px;
+      border: 1px solid rgba(211, 183, 108, .65);
+      border-radius: 3px;
+      color: var(--gold-light);
+    }
+
+    .hero {
+      position: relative;
+      isolation: isolate;
+      min-height: 610px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 82% 28%, rgba(135, 155, 114, .2), transparent 34%),
+        radial-gradient(ellipse at 72% 88%, rgba(211, 183, 108, .11), transparent 36%),
+        linear-gradient(110deg, #10150f 4%, #182117 56%, #252b1e 100%);
+    }
+    .hero::after {
+      position: absolute;
+      z-index: -1;
+      top: 12%;
+      right: -150px;
+      width: 540px;
+      height: 540px;
+      border: 1px solid rgba(234, 217, 165, .16);
+      border-radius: 50%;
+      content: "";
+      box-shadow: 0 0 0 46px rgba(234, 217, 165, .025), 0 0 0 92px rgba(234, 217, 165, .02);
+    }
+    .hero-content { max-width: 720px; padding-block: 94px 110px; }
+    .hero h1 {
+      max-width: 680px;
+      margin: 21px 0 18px;
+      font: 400 clamp(2.8rem, 6.3vw, 5.2rem)/1.04 var(--serif);
+      letter-spacing: -.045em;
+    }
+    .hero h1 em { color: var(--gold-light); font-weight: 400; }
+    .hero-copy { max-width: 580px; margin: 0; color: #d1d3cb; font-size: 1.05rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 31px; }
+    .button {
+      min-height: 49px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 0 20px;
+      border: 1px solid var(--gold);
+      border-radius: 3px;
+      background: var(--gold);
+      color: #17180f;
+      font-size: .83rem;
+      font-weight: 750;
+      text-decoration: none;
+      transition: background .2s ease, color .2s ease, transform .2s ease;
+    }
+    .button:hover { transform: translateY(-2px); background: var(--gold-light); }
+    .button-secondary { background: transparent; color: var(--ink); }
+    .button-secondary:hover { color: #17180f; }
+    .button .arrow { font-size: 1.1rem; line-height: 1; }
+    .hero-note { margin-top: 23px; color: #c0c3b9; font-size: .78rem; }
+    .hero-note span { padding-inline: 8px; color: var(--gold); }
+
+    .proof-strip { border-block: 1px solid var(--line); background: #141812; }
+    .proof-inner {
+      min-height: 85px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      align-items: center;
+    }
+    .proof-item { padding: 10px 24px; border-right: 1px solid var(--line); text-align: center; }
+    .proof-item:first-child { padding-left: 0; }
+    .proof-item:last-child { padding-right: 0; border-right: 0; }
+    .proof-item strong { display: block; color: var(--gold-light); font: 400 1.06rem var(--serif); }
+    .proof-item span { display: block; margin-top: 3px; color: var(--muted); font-size: .72rem; letter-spacing: .05em; }
+
+    .section { padding-block: 94px; }
+    .section-heading { max-width: 650px; margin: 0 auto 42px; text-align: center; }
+    .section-heading .eyebrow { justify-content: center; }
+    .section-heading h2 {
+      margin: 12px 0 10px;
+      font: 400 clamp(2.1rem, 4vw, 3.2rem)/1.12 var(--serif);
+      letter-spacing: -.035em;
+    }
+    .section-heading p { max-width: 540px; margin: auto; color: var(--muted); }
+    .products-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .product-card {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      background: var(--surface);
+      transition: border-color .2s ease, transform .2s ease;
+    }
+    .product-card:hover { transform: translateY(-4px); border-color: rgba(211, 183, 108, .52); }
+    .product-image { position: relative; height: 220px; overflow: hidden; background: #252a22; }
+    .product-image img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      transition: transform .5s ease;
+    }
+    .product-card:hover .product-image img { transform: scale(1.04); }
+    .product-image::after { position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgba(12, 14, 11, .38)); content: ""; }
+    .product-number { position: absolute; z-index: 1; top: 15px; left: 16px; color: #fff; font: 400 .86rem var(--serif); }
+    .product-body { padding: 21px 21px 19px; }
+    .product-type { color: var(--gold); font-size: .67rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+    .product-body h3 { margin: 7px 0 8px; font: 400 1.44rem/1.2 var(--serif); }
+    .product-body p { min-height: 68px; margin: 0; color: var(--muted); font-size: .86rem; }
+    .product-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 19px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      color: #d6d7ce;
+      font-size: .72rem;
+    }
+    .product-meta strong { color: var(--gold-light); font-weight: 650; }
+
+    .export-panel {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 32px;
+      margin-top: 26px;
+      padding: 34px 38px;
+      overflow: hidden;
+      border: 1px solid rgba(211, 183, 108, .35);
+      border-radius: 5px;
+      background: linear-gradient(115deg, #24271b, #1a1e17 70%);
+    }
+    .export-panel::after {
+      position: absolute;
+      top: -105px;
+      right: 15%;
+      width: 250px;
+      height: 250px;
+      border: 1px solid rgba(211, 183, 108, .13);
+      border-radius: 50%;
+      content: "";
+      box-shadow: 0 0 0 32px rgba(211, 183, 108, .025);
+      pointer-events: none;
+    }
+    .export-panel h3 { margin: 0 0 7px; font: 400 1.75rem var(--serif); }
+    .export-panel p { margin: 0; color: #c2c3b9; font-size: .86rem; }
+    .export-terms { margin-top: 10px !important; color: var(--gold-light) !important; font-size: .76rem !important; }
+    .export-panel .button { position: relative; z-index: 1; white-space: nowrap; }
+
+    .why-section { background: #151914; }
+    .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .why-card { padding: 26px 24px; border: 1px solid var(--line); border-radius: 5px; background: rgba(255,255,255,.015); }
+    .why-icon {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(211, 183, 108, .35);
+      border-radius: 50%;
+      color: var(--gold-light);
+      font-size: 1.1rem;
+    }
+    .why-card h3 { margin: 17px 0 7px; font: 400 1.26rem var(--serif); }
+    .why-card p { margin: 0; color: var(--muted); font-size: .85rem; }
+    .location-band { padding: 26px 0; border-top: 1px solid var(--line); background: #11150f; }
+    .location-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .location-inner p { margin: 0; color: #d0d1c8; font-size: .84rem; }
+    .location-inner strong { color: var(--gold-light); font-weight: 650; }
+
+    .site-footer { padding-block: 51px 24px; background: #0b0d0a; }
+    .footer-main { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px; padding-bottom: 35px; }
+    .footer-about p { max-width: 350px; margin: 14px 0 0; color: var(--muted); font-size: .83rem; }
+    .footer-title { margin: 0 0 13px; color: var(--gold-light); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; }
+    .footer-contact p { margin: 5px 0; color: var(--muted); font-size: .82rem; }
+    .footer-contact a { text-decoration-color: rgba(211, 183, 108, .5); text-underline-offset: 3px; }
+    .footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding-top: 19px; border-top: 1px solid var(--line); color: #777d72; font-size: .72rem; }
+    .footer-legal { display: flex; gap: 17px; }
+    .footer-legal a { color: inherit; text-decoration: none; }
+    .footer-legal a:hover { color: var(--gold-light); }
+    .whatsapp-float {
+      position: fixed;
+      z-index: 15;
+      right: 22px;
+      bottom: 22px;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 13px 17px;
+      border: 1px solid rgba(255,255,255,.18);
+      border-radius: 3px;
+      background: #237b51;
+      box-shadow: 0 8px 26px rgba(0,0,0,.32);
+      color: white;
+      font-size: .8rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background .2s ease, transform .2s ease;
+    }
+    .whatsapp-float:hover { transform: translateY(-2px); background: #298c5c; }
+    .whatsapp-float svg { width: 18px; height: 18px; fill: currentColor; }
+
+    @media (max-width: 850px) {
+      .hero { min-height: 560px; background-position: center, center, 58% center; }
+      .products-grid { grid-template-columns: repeat(2, 1fr); }
+      .why-grid { grid-template-columns: 1fr; }
+      .why-card { display: grid; grid-template-columns: 42px 1fr; column-gap: 16px; }
+      .why-icon { grid-row: span 2; }
+      .why-card h3 { margin: 0 0 4px; }
+      .why-card p { grid-column: 2; }
+      .main-nav { gap: 16px; }
+    }
+    @media (max-width: 620px) {
+      .wrap { width: min(100% - 36px, var(--content)); }
+      .header-inner { min-height: 68px; align-items: flex-start; flex-direction: column; justify-content: center; gap: 9px; padding-block: 11px; }
+      .brand-mark { width: 33px; height: 33px; }
+      .brand-name { font-size: .8rem; }
+      .brand-sub { font-size: .56rem; }
+      .main-nav { width: 100%; gap: 21px; overflow-x: auto; padding: 2px 0 4px; scrollbar-width: none; }
+      .main-nav::-webkit-scrollbar { display: none; }
+      .main-nav a { flex: 0 0 auto; font-size: .75rem; }
+      .main-nav .nav-cta { padding: 5px 10px; }
+      .hero { min-height: 540px; background-position: center, center, 62% center; }
+      .hero-content { padding-block: 75px 78px; }
+      .hero h1 { font-size: clamp(2.65rem, 12vw, 4rem); }
+      .hero-copy { font-size: .96rem; }
+      .hero-note { max-width: 330px; line-height: 1.8; }
+      .proof-inner { grid-template-columns: 1fr; padding-block: 9px; }
+      .proof-item, .proof-item:first-child, .proof-item:last-child { padding: 11px 0; border-right: 0; }
+      .proof-item + .proof-item { border-top: 1px solid var(--line); }
+      .section { padding-block: 69px; }
+      .section-heading { margin-bottom: 30px; }
+      .products-grid { grid-template-columns: 1fr; gap: 14px; }
+      .product-image { height: 225px; }
+      .product-body p { min-height: 0; }
+      .export-panel { grid-template-columns: 1fr; gap: 20px; padding: 26px 22px; }
+      .export-panel .button { justify-self: start; }
+      .location-inner { align-items: flex-start; flex-direction: column; }
+      .footer-main { grid-template-columns: 1fr 1fr; gap: 27px 18px; }
+      .footer-about { grid-column: 1 / -1; }
+      .footer-bottom { align-items: flex-start; flex-direction: column; gap: 10px; }
+      .whatsapp-float { right: 14px; bottom: 14px; padding: 12px 14px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="ZEFA Commodities home">
+        <span class="brand-mark" aria-hidden="true">Z</span>
+        <span><span class="brand-name">ZEFA</span><span class="brand-sub">KOMODITI NUSANTARA</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#products">Products</a>
+        <a href="#why">Why ZEFA</a>
+        <a href="#export">Export</a>
+        <a class="nav-cta" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-content">
+          <span class="eyebrow">From Indonesia, with purpose</span>
+          <h1 id="hero-title">Indonesian origins.<br><em>Global standards.</em></h1>
+          <p class="hero-copy">Sourcing quality commodities for international markets, with dependable service from our home in West Java.</p>
+          <div class="hero-actions">
+            <a class="button" href="#products">Explore our products <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="https://wa.me/62895637479952?text=Halo%20ZEFA,%20saya%20mau%20tanya%20produk%20export" target="_blank" rel="noopener noreferrer">Talk to our team</a>
+          </div>
+          <p class="hero-note">Production <span>•</span> Sales <span>•</span> Export <span>•</span> Depok, West Java</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="proof-strip" aria-label="Company highlights">
+      <div class="wrap proof-inner">
+        <div class="proof-item"><strong>Since 2019</strong><span>Experience in Indonesian commodities</span></div>
+        <div class="proof-item"><strong>Export-ready</strong><span>Products for international buyers</span></div>
+        <div class="proof-item"><strong>One reliable partner</strong><span>From sourcing through shipment</span></div>
+      </div>
+    </div>
+
+    <section class="section" id="products" aria-labelledby="products-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow">Our portfolio</span>
+          <h2 id="products-title">Products of Indonesia</h2>
+          <p>Explore a considered range of Indonesian commodities, prepared for buyers around the world.</p>
+        </div>
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-image"><img src="assets/palm-kernel-meal.svg" alt="Illustration of palm kernel meal" loading="lazy"><span class="product-number">01</span></div>
+            <div class="product-body">
+              <span class="product-type">Animal feed</span>
+              <h3>Palm Kernel Meal</h3>
+              <p>High-protein animal feed: dried, brown fibrous meal prepared to export standard.</p>
+              <div class="product-meta"><span>Minimum order</span><strong>25 MT</strong></div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="assets/green-coffee.svg" alt="Illustration of green coffee beans" loading="lazy"><span class="product-number">02</span></div>
+            <div class="product-body">
+              <span class="product-type">Coffee</span>
+              <h3>Green Coffee Beans</h3>
+              <p>Specialty-grade raw coffee beans, clean and carefully sorted for your requirements.</p>
+              <div class="product-meta"><span>Minimum order</span><strong>1 MT</strong></div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="assets/agarwood.svg" alt="Illustration of agarwood with resin grain" loading="lazy"><span class="product-number">03</span></div>
+            <div class="product-body">
+              <span class="product-type">Agarwood</span>
+              <h3>Tunggul Win Agarwood</h3>
+              <p>Premium-quality agarwood with rich resin. Grades and specifications available on request.</p>
+              <div class="product-meta"><span>Minimum order</span><strong>10 KG</strong></div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="assets/coconut-charcoal.svg" alt="Illustration of coconut shell charcoal" loading="lazy"><span class="product-number">04</span></div>
+            <div class="product-body">
+              <span class="product-type">Charcoal</span>
+              <h3>Coconut Shell Charcoal</h3>
+              <p>Natural charcoal lumps with a long burn and low ash content.</p>
+              <div class="product-meta"><span>Minimum order</span><strong>10 MT</strong></div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="assets/charcoal-briquettes.svg" alt="Illustration of square charcoal briquettes" loading="lazy"><span class="product-number">05</span></div>
+            <div class="product-body">
+              <span class="product-type">Briquettes</span>
+              <h3>Charcoal Briquettes</h3>
+              <p>Square cube briquettes for shisha and BBQ, made to meet your order specifications.</p>
+              <div class="product-meta"><span>Minimum order</span><strong>10 MT</strong></div>
+            </div>
+          </article>
+        </div>
+
+        <aside class="export-panel" id="export" aria-labelledby="export-title">
+          <div>
+            <h3 id="export-title">Planning your next shipment?</h3>
+            <p>Tell us what you need and our team will help prepare a tailored quotation.</p>
+            <p class="export-terms">USD payment · T/T bank transfer · 50% deposit, 50% before shipment</p>
+          </div>
+          <a class="button" href="https://wa.me/62895637479952?text=Halo%20ZEFA,%20saya%20mau%20request%20quote%20untuk%20export" target="_blank" rel="noopener noreferrer">Request a quote <span class="arrow" aria-hidden="true">→</span></a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section why-section" id="why" aria-labelledby="why-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow">The ZEFA difference</span>
+          <h2 id="why-title">Trade with confidence</h2>
+          <p>A responsive Indonesian partner focused on quality, clear communication and reliable delivery.</p>
+        </div>
+        <div class="why-grid">
+          <article class="why-card">
+            <span class="why-icon" aria-hidden="true">↗</span>
+            <h3>Worldwide export</h3>
+            <p>We work with trusted logistics partners to coordinate shipments to international markets.</p>
+          </article>
+          <article class="why-card">
+            <span class="why-icon" aria-hidden="true">$</span>
+            <h3>Clear transactions</h3>
+            <p>USD payment and transparent terms help keep each order straightforward.</p>
+          </article>
+          <article class="why-card">
+            <span class="why-icon" aria-hidden="true">✳</span>
+            <h3>Responsible sourcing</h3>
+            <p>We prioritize considered sourcing and consistent quality across our product range.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="location-band">
+      <div class="wrap location-inner">
+        <p><strong>Based in Depok, West Java.</strong> Connecting Indonesian commodities with global buyers.</p>
+        <a class="button button-secondary" href="#contact">Contact ZEFA <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="wrap">
+      <div class="footer-main">
+        <div class="footer-about">
+          <a class="brand" href="#top" aria-label="ZEFA Commodities home">
+            <span class="brand-mark" aria-hidden="true">Z</span>
+            <span><span class="brand-name">ZEFA</span><span class="brand-sub">KOMODITI NUSANTARA</span></span>
+          </a>
+          <p>Your partner for Indonesian commodities, committed to quality, sustainability and global trade.</p>
+        </div>
+        <div class="footer-contact">
+          <h2 class="footer-title">Contact</h2>
+          <p>Depok, West Java, Indonesia</p>
+          <p><a href="mailto:zefakomoditinusantara@gmail.com">zefakomoditinusantara@gmail.com</a></p>
+          <p><a href="https://wa.me/62895637479952" target="_blank" rel="noopener noreferrer">+62 895-6374-79952</a></p>
+        </div>
+        <div class="footer-contact">
+          <h2 class="footer-title">Explore</h2>
+          <p><a href="#products">Our products</a></p>
+          <p><a href="#why">Why ZEFA</a></p>
+          <p><a href="#export">Export enquiries</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 PT ZEFA KOMODITI NUSANTARA. All rights reserved.</span>
+        <span class="footer-legal"><a href="#contact">Privacy</a><a href="#contact">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/62895637479952?text=Halo%20ZEFA" target="_blank" rel="noopener noreferrer" aria-label="Chat with ZEFA on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.48 15.02L2 22l5.12-1.34A9.93 9.93 0 1 0 12.04 2Zm0 18.1a8.16 8.16 0 0 1-4.16-1.14l-.3-.18-3.04.8.81-2.96-.2-.3a8.16 8.16 0 1 1 6.89 3.78Zm4.48-6.12c-.25-.12-1.48-.73-1.71-.81-.23-.09-.4-.12-.57.12-.17.25-.65.81-.8.98-.15.17-.3.19-.55.06-.25-.12-1.05-.39-2-.1-.74-.66-1.23-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.49-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.08s.89 2.41 1.02 2.58c.12.16 1.75 2.67 4.24 3.74.59.25 1.05.4 1.41.51.6.19 1.15.16 1.58.1.48-.07 1.48-.61 1.69-1.2.21-.59.21-1.1.15-1.2-.06-.11-.23-.18-.48-.3Z"/></svg>
+    WhatsApp
+  </a>
+</body>
+</html>
